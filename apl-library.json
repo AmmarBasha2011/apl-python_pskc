@@ -1,9 +1,9 @@
 {
-  "name": "python_pskc",
+  "name": "pskc",
   "package": "python-pskc",
   "version": "1.0.0",
-  "title": "مكتبة python_pskc للغة APL",
-  "description": "مكتبة python_pskc للغة APL. كلمات عربية للغة APL تلف حزمة pskc.",
+  "title": "مكتبة pskc للغة APL",
+  "description": "مكتبة pskc للغة APL. كلمات عربية للغة APL تلف حزمة pskc.",
   "entry": "python_pskc_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
