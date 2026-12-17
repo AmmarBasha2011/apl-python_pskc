@@ -1,11 +1,11 @@
-# مكتبة python_pskc للغة APL
+# مكتبة pskc للغة APL
 
-مكتبة python_pskc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pskc`.
+مكتبة pskc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pskc`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل python_pskc
+عمار مكتبة تحميل pskc
 ```
 
 أو من داخل مشروعك:
