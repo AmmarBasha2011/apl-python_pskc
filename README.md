@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة pskc للغة APL
 
 مكتبة pskc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pskc`.
